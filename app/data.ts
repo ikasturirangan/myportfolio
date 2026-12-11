@@ -62,16 +62,57 @@ type Education = {
 
 export const PROJECTS: Project[] = [
   {
-    name: 'High Speed Current Detection Circuit for GIS Flashover Detection',
+    name: 'BioMEMS Microneedles for Levodopa Sensing',
     description:
-      'Siemens Energy Ltd. - Built a fast-response current detection circuit for GIS flashover mitigation, improving operational efficiency and reducing downtime.',
+      'At NYU, I modeled a swellable hyaluronic acid microneedle patch concept for measuring levodopa in interstitial fluid. The model tracked fluid uptake, drug transport through the hydrogel, and the response at the sensing electrode.',
+    id: 'biomems',
+    highlights: [
+      'Ran 74 Python finite-volume transport simulations and separately screened the needles for elastic buckling.',
+      'The reference pulse simulation predicted a 5.8-minute lag to peak current and a 1.8-minute recovery.',
+      'For the 37-needle array under a fixed levodopa input, the model predicted 124 minutes from dry and 16 minutes from prehydrated to reach 90% of steady current. Visualized the design and predicted transport in ParaView.',
+    ],
+  },
+  {
+    name: 'Limiting Oxygen Index Test Apparatus',
+    description:
+      'I designed a bespoke limiting oxygen index apparatus in SolidWorks and fabricated it from scratch with a four-person team at the NYU Fire Lab for combustion and flame-spread research.',
+    id: 'loi-apparatus',
+    highlights: [
+      'Followed ASTM D2863 and ISO 4589 and selected and integrated the sensors and test instrumentation.',
+      'Produced machining drawings with GD&T per ASME Y14.5-2018 and documented the assembly and test setup.',
+      'Used hot-wire anemometry to check ANSYS Fluent and OpenLB airflow predictions after refining the mixing chamber geometry.',
+    ],
+  },
+  {
+    name: 'Teleoperated Robotic Slit Lamp',
+    description:
+      'At Eyemote Vision, I designed the mechanical assemblies for a remotely operated slit lamp and led the team that built the first working prototype.',
+    id: 'eyemote-slit-lamp',
+    highlights: [
+      'Worked with healthcare professionals to define product requirements and designed the assemblies in SolidWorks.',
+      'Led a 12-person team across mechanical design, computer science, and embedded systems to integrate electronics, firmware, and imaging software.',
+      'Refined sensor alignment and troubleshot reliability across 50+ prototype iterations using bench tests and clinical feedback. Maintained bills of materials, assembly instructions, and test checklists.',
+    ],
+  },
+  {
+    name: 'Mechanical Testing of 316L Stainless Steel Lattices',
+    description:
+      'In a three-person NYU team, I tested the compression and tensile response of 10 lattice specimens made by laser powder bed fusion.',
+    id: 'lattice-testing',
+    highlights: [
+      'Used an Instron universal testing machine to measure the response under compression and tension.',
+      'Measured compressive stresses of 15.48–18.61 MPa across five specimens at 10 mm of displacement.',
+    ],
+  },
+  {
+    name: 'High-Speed Flashover Detection for Switchgear',
+    description:
+      'At Siemens Energy, I designed a high-speed current-sensing module to detect localized flashover in gas-insulated switchgear.',
     video: '/P1.webp',
     id: 'project-1',
     mediaAlt: 'High speed current detection circuit prototype',
     highlights: [
-      'Developed a high-speed current detection circuit for GIS flashover detection.',
-      'Designed and implemented a fast-response system to mitigate flashover effects.',
-      'Improved operational efficiency and reduced downtime significantly.',
+      'Designed the 240 ns detection module to help identify and isolate the affected chamber.',
     ],
   },
   {
@@ -103,14 +144,14 @@ export const PROJECTS: Project[] = [
     ],
   },
   {
-    name: 'Design and Evaluation of Novel Finger Force Measurement Unit',
+    name: 'Finger Force and Angle Measurement Device',
     description:
-      'Toronto Metropolitan University - Designed a finger force measurement device using field-oriented control principles, with feasibility studies and experimental validation.',
+      'At Toronto Metropolitan University, I designed and tested a device to measure finger force and angle for stroke rehabilitation research.',
     id: 'project-4',
     highlights: [
-      'Designed a finger force measurement device using field oriented control principles.',
-      'Applied design thinking methodology to develop the product from scratch.',
-      'Conducted feasibility studies and experimental performance assessment.',
+      'Built a custom ESP32 board with a TMC6300-LA motor driver, Hall-effect sensing, and reverse-current sensing.',
+      'Wrote the field-oriented motor control logic and calibrated the sensors on the bench.',
+      'Verified force accuracy of 0.1 N and angular accuracy of 0.8°.',
     ],
   },
   {
@@ -145,30 +186,53 @@ export const PROJECTS: Project[] = [
 
 export const WORK_EXPERIENCE: WorkExperience[] = [
   {
-    company: 'Eyemote Vision',
-    title: 'Chief Product Officer',
-    start: 'Jul 2023',
+    company: 'NYU Tandon School of Engineering',
+    title: 'Teaching Assistant, Engineering Design Methods',
+    start: 'Sep 2026',
     end: 'Present',
-    link: 'https://eyemote.vision',
-    id: 'work1',
+    link: 'https://engineering.nyu.edu',
+    id: 'nyu-ta',
     highlights: [
-      'Led cross-functional mechanical, electronics, and software teams to take a teleoperable robotic slit lamp from MVP to production prototype.',
-      'Directed the design and rollout of an integrated EHR platform to streamline interoperability and clinical workflows.',
-      'Managed investor, NGO, and legal stakeholder engagement to secure early-stage funding and partnerships.',
-      'Oversaw iterative hardware and software testing cycles to improve performance and user experience.',
+      'Taught 85 students to build SolidWorks parts, assemblies, and 2D engineering drawings for ME-UY 2123.',
+      'Created modeling and drawing assignments with step-by-step solutions.',
+      'Reviewed 2,500+ submissions and gave feedback on geometry, mass properties, and drawing accuracy.',
     ],
   },
   {
-    company: 'Siemens Ltd. | Gas Insulated Switch-Gears',
-    title: 'Engineering Intern',
-    start: 'Apr 2023',
+    company: 'NYU Fire Lab / Ignyte Lab',
+    title: 'Graduate Summer Researcher',
+    start: 'Jun 2026',
+    end: 'Present',
+    id: 'nyu-fire-lab',
+    highlights: [
+      'Designed and fabricated a Limiting Oxygen Index apparatus within a four-person team, following ASTM D2863 and ISO 4589.',
+      'Integrated test instrumentation and checked airflow predictions against hot-wire anemometry measurements.',
+    ],
+  },
+  {
+    company: 'Eyemote Vision Inc.',
+    title: 'Hardware Engineering Lead',
+    start: 'Jul 2023',
+    end: 'Aug 2025',
+    link: 'https://eyemote.vision',
+    id: 'work1',
+    highlights: [
+      'Designed slit-lamp assemblies in SolidWorks and led a 12-person team to build and integrate the first working prototype.',
+      'Refined sensor alignment and reliability through 50+ prototype iterations and maintained the BOM, assembly instructions, and test checklists.',
+      'Directed the design and rollout of an integrated EHR platform to streamline interoperability and clinical workflows.',
+      'Managed investor, NGO, and legal stakeholder engagement to secure early-stage funding and partnerships.',
+    ],
+  },
+  {
+    company: 'Siemens Energy Ltd.',
+    title: 'Engineering Intern, Gas-Insulated Switchgear',
+    start: 'Mar 2023',
     end: 'May 2023',
     link: 'https://www.siemens.com',
     id: 'work2',
     highlights: [
-      'Built an AR visualization library for 8DN8/8DN9/8DQ1 GIS to enhance onsite demos.',
+      'Built an augmented reality library for onsite demos of the 8DN8, 8DN9, and 8DQ1 switchgear families.',
       'Designed a 240 ns high-speed current detection module for localized GIS flashover.',
-      'Projected to cut downtime by up to 70% and reduce maintenance costs.',
     ],
   },
   {
@@ -180,8 +244,8 @@ export const WORK_EXPERIENCE: WorkExperience[] = [
     id: 'work3',
     highlights: [
       'Built a finger force and angle sensing device for a stroke rehabilitation study.',
-      'Implemented FOC algorithms for precise tracking and control.',
-      'Achieved 0.1 N force accuracy and 0.8 deg angular accuracy through testing.',
+      'Built a custom controller board and wrote the field-oriented motor control logic.',
+      'Calibrated the sensors and verified 0.1 N force accuracy and 0.8° angular accuracy.',
     ],
   },
   {
@@ -370,9 +434,9 @@ export const EMAIL = 'ikasturirangan@gmail.com'
 export const EDUCATION: Education[] = [
   {
     institution: 'New York University Tandon School of Engineering',
-    degree: 'Master of Science - Mechanical Engineering (GPA: 3.8/4)',
-    start: 'Aug 2025',
-    end: 'May 2027',
+    degree: 'Master of Science in Mechanical Engineering (GPA 3.778/4.0)',
+    start: 'Sep 2025',
+    end: 'Expected May 2027',
     link: 'https://engineering.nyu.edu',
     id: 'edu1',
   },

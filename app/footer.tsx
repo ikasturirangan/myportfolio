@@ -1,6 +1,5 @@
 'use client'
 import { AnimatedBackground } from '@/components/ui/animated-background'
-import { TextLoop } from '@/components/ui/text-loop'
 import { MonitorIcon, MoonIcon, SunIcon } from 'lucide-react'
 import { useTheme } from 'next-themes'
 import { useEffect, useState } from 'react'
@@ -46,19 +45,20 @@ function ThemeSwitch() {
       }}
       enableHover={false}
       onValueChange={(id) => {
-        setTheme(id as string)
+        if (id) setTheme(id)
       }}
     >
-      {THEMES_OPTIONS.map((theme) => {
+      {THEMES_OPTIONS.map((option) => {
         return (
           <button
-            key={theme.id}
+            key={option.id}
             className="inline-flex h-7 w-7 items-center justify-center text-zinc-500 transition-colors duration-100 focus-visible:outline-2 data-[checked=true]:text-zinc-950 dark:text-zinc-400 dark:data-[checked=true]:text-zinc-50"
             type="button"
-            aria-label={`Switch to ${theme.label} theme`}
-            data-id={theme.id}
+            aria-label={`Switch to ${option.label} theme`}
+            aria-pressed={theme === option.id}
+            data-id={option.id}
           >
-            {theme.icon}
+            {option.icon}
           </button>
         )
       })}
@@ -69,14 +69,11 @@ function ThemeSwitch() {
 export function Footer() {
   return (
     <footer className="mt-20 border-t border-zinc-100 px-0 py-5 sm:mt-24 dark:border-zinc-800">
-      <div className="flex items-center justify-between">
-        <a href="https://github.com/ibelick/nim" target="_blank">
-          <TextLoop className="text-xs text-zinc-500">
-            <span>© 2026 Kasturirangan Iyengar</span>
-            <span>Brooklyn, New York</span>
-          </TextLoop>
-        </a>
-        <div className="text-xs text-zinc-400">
+      <div className="flex items-center justify-between gap-3">
+        <p className="text-xs text-zinc-500">
+          © 2026 Kasturirangan Iyengar · Brooklyn, New York
+        </p>
+        <div className="shrink-0 text-xs text-zinc-400">
           <ThemeSwitch />
         </div>
       </div>

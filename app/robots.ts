@@ -8,6 +8,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: '/private/',
     },
-    sitemap: `${WEBSITE_URL}/sitemap.xml`,
+    sitemap: new URL('/sitemap.xml', WEBSITE_URL).toString(),
   }
 }

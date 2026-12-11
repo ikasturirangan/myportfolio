@@ -21,7 +21,7 @@ export function Header() {
             <div className="relative h-10 w-10 shrink-0 cursor-zoom-in overflow-hidden rounded-full ring-1 ring-zinc-200 dark:ring-zinc-800">
               <Image
                 src="/avatar.jpeg"
-                alt="Avatar"
+                alt="Portrait of Kasturirangan Iyengar"
                 fill
                 sizes="40px"
                 style={{ objectFit: 'cover' }}
@@ -34,7 +34,7 @@ export function Header() {
               <div className="flex items-center justify-center">
                 <MorphingDialogImage
                   src="/avatar.jpeg"
-                  alt="Avatar large"
+                  alt="Portrait of Kasturirangan Iyengar"
                   style={{ maxWidth: '100%', height: 'auto', display: 'block', borderRadius: 12 }}
                 />
               </div>
@@ -56,7 +56,7 @@ export function Header() {
             className="text-zinc-600 dark:text-zinc-500"
             delay={0.5}
           >
-            Design Engineer | Product Lead | Mechanical Engineer
+            Mechanical Engineering | Hardware R&D
           </TextEffect>
         </div>
       </div>
