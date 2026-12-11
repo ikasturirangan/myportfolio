@@ -5,6 +5,9 @@ import { PROJECTS } from '../data'
 
 export const metadata = {
   title: 'Projects',
+  description:
+    'Kasturirangan Iyengar’s work in medical device hardware, test equipment, sensors, and mechanical design.',
+  alternates: { canonical: '/projects' },
 }
 
 export default function ProjectsPage() {
@@ -24,14 +27,14 @@ export default function ProjectsPage() {
           </Link>
         </div>
         <p className="text-zinc-600 dark:text-zinc-400">
-          A selection of multi-domain work focused on fast iteration, rigorous
-          testing, and real-world impact.
+          Mechanical design, prototypes, simulations, and bench testing from my
+          work at NYU, in industry, and in research labs.
         </p>
       </section>
 
       <section className="grid grid-cols-1 gap-10">
         {PROJECTS.map((project) => (
-          <div key={project.id} className="space-y-3">
+          <article key={project.id} id={project.id} className="scroll-mt-6 space-y-3">
             {project.video ? (
               <div className="relative rounded-2xl bg-zinc-50/40 p-1 ring-1 ring-zinc-200/50 ring-inset dark:bg-zinc-950/40 dark:ring-zinc-800/50">
                 <ProjectMedia
@@ -41,20 +44,20 @@ export default function ProjectsPage() {
               </div>
             ) : null}
             <div className="space-y-2.5 px-1">
-              {project.link ? (
-                <a
-                  className="font-base group relative inline-block font-[450] text-zinc-900 dark:text-zinc-50"
-                  href={project.link}
-                  target="_blank"
-                >
-                  {project.name}
-                  <span className="absolute bottom-0.5 left-0 block h-[1px] w-full max-w-0 bg-zinc-900 dark:bg-zinc-50 transition-all duration-200 group-hover:max-w-full"></span>
-                </a>
-              ) : (
-                <div className="font-base inline-block font-[450] text-zinc-900 dark:text-zinc-50">
-                  {project.name}
-                </div>
-              )}
+              <h2 className="text-lg font-medium text-zinc-900 dark:text-zinc-50">
+                {project.link ? (
+                  <a
+                    className="underline-offset-4 hover:underline"
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {project.name}
+                  </a>
+                ) : (
+                  project.name
+                )}
+              </h2>
               <p className="text-base text-zinc-600 dark:text-zinc-400">
                 {project.description}
               </p>
@@ -64,7 +67,7 @@ export default function ProjectsPage() {
                 ))}
               </ul>
             </div>
-          </div>
+          </article>
         ))}
       </section>
     </main>

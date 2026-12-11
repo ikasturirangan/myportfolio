@@ -18,10 +18,10 @@ export function ProjectMedia({ src, alt }: ProjectMediaProps) {
   const isVideo = /\.(mp4|webm|ogg|mov)$/i.test(src)
   const cardClasses = isVideo
     ? 'aspect-video w-full cursor-zoom-in rounded-xl'
-    : 'aspect-video w-full cursor-zoom-in rounded-xl object-cover'
+    : 'aspect-video w-full cursor-zoom-in rounded-xl object-contain'
   const modalClasses = isVideo
     ? 'aspect-video h-[50vh] w-full rounded-xl md:h-[70vh]'
-    : 'aspect-video h-[50vh] w-full rounded-xl object-cover md:h-[70vh]'
+    : 'aspect-video h-[50vh] w-full rounded-xl object-contain md:h-[70vh]'
 
   return (
     <MorphingDialog
