@@ -116,10 +116,10 @@ export default function Personal() {
         </div>
         <ul className="grid gap-2.5 sm:grid-cols-2">
           {FEATURED_PROJECTS.map((project) => (
-            <li key={project.id} className="min-w-0">
+            <li key={project.slug} className="min-w-0">
               <Link
                 className="flex h-full items-center rounded-xl border border-zinc-200 px-4 py-3 text-sm transition-colors hover:bg-zinc-50 focus-visible:outline-2 dark:border-zinc-800 dark:hover:bg-zinc-900"
-                href={`/projects#${project.id}`}
+                href={`/projects/${project.slug}`}
               >
                 {project.name}
               </Link>

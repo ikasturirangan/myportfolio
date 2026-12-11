@@ -3,7 +3,8 @@ type Project = {
   description: string
   link?: string
   video?: string
-  id: string
+  slug: string
+  legacyAnchor?: string
   mediaAlt?: string
   highlights: string[]
 }
@@ -65,7 +66,7 @@ export const PROJECTS: Project[] = [
     name: 'BioMEMS Microneedles for Levodopa Sensing',
     description:
       'At NYU, I modeled a swellable hyaluronic acid microneedle patch concept for measuring levodopa in interstitial fluid. The model tracked fluid uptake, drug transport through the hydrogel, and the response at the sensing electrode.',
-    id: 'biomems',
+    slug: 'biomems',
     video: '/biomems-mold.webp',
     mediaAlt: 'CAD rendering of the mold master for the 37-needle BioMEMS array',
     highlights: [
@@ -78,7 +79,7 @@ export const PROJECTS: Project[] = [
     name: 'Limiting Oxygen Index Test Apparatus',
     description:
       'I designed a bespoke limiting oxygen index apparatus in SolidWorks and fabricated it from scratch with a four-person team at the NYU Fire Lab for combustion and flame-spread research.',
-    id: 'loi-apparatus',
+    slug: 'loi-apparatus',
     highlights: [
       'Followed ASTM D2863 and ISO 4589 and selected and integrated the sensors and test instrumentation.',
       'Produced machining drawings with GD&T per ASME Y14.5-2018 and documented the assembly and test setup.',
@@ -89,7 +90,7 @@ export const PROJECTS: Project[] = [
     name: 'Teleoperated Robotic Slit Lamp',
     description:
       'At Eyemote Vision, I designed the mechanical assemblies for a remotely operated slit lamp and led the team that built the first working prototype.',
-    id: 'eyemote-slit-lamp',
+    slug: 'eyemote-slit-lamp',
     highlights: [
       'Worked with healthcare professionals to define product requirements and designed the assemblies in SolidWorks.',
       'Led a 12-person team across mechanical design, computer science, and embedded systems to integrate electronics, firmware, and imaging software.',
@@ -100,7 +101,7 @@ export const PROJECTS: Project[] = [
     name: 'Mechanical Testing of 316L Stainless Steel Lattices',
     description:
       'In a three-person NYU team, I tested the compression and tensile response of 10 lattice specimens made by laser powder bed fusion.',
-    id: 'lattice-testing',
+    slug: 'lattice-testing',
     highlights: [
       'Used an Instron universal testing machine to measure the response under compression and tension.',
       'Measured compressive stresses of 15.48–18.61 MPa across five specimens at 10 mm of displacement.',
@@ -111,7 +112,8 @@ export const PROJECTS: Project[] = [
     description:
       'At Siemens Energy, I designed a high-speed current-sensing module to detect localized flashover in gas-insulated switchgear.',
     video: '/P1.webp',
-    id: 'project-1',
+    slug: 'switchgear-flashover-detection',
+    legacyAnchor: 'project-1',
     mediaAlt: 'High speed current detection circuit prototype',
     highlights: [
       'Designed the 240 ns detection module to help identify and isolate the affected chamber.',
@@ -122,7 +124,8 @@ export const PROJECTS: Project[] = [
     description:
       'Structura Energy Pvt. Ltd. - Led development of a cost-effective, durable solar ballast mounting structure using CAD modeling, 3D printing, and FEA.',
     video: '/P2.webp',
-    id: 'project-2',
+    slug: 'solar-ballast-mounting',
+    legacyAnchor: 'project-2',
     mediaAlt: 'Solar ballast mounting design model',
     highlights: [
       'Led development of a robust and efficient solar ballast mounting structure.',
@@ -135,7 +138,8 @@ export const PROJECTS: Project[] = [
     description:
       'MGM University | Reverse Engineering and Additive Manufacturing Lab - Adapted a Voron V0 into a bio printer with a custom extrusion system, specialized nozzles, and bio-ink reservoirs.',
     video: '/P3.webp',
-    id: 'project-3',
+    slug: 'open-source-bioprinter',
+    legacyAnchor: 'project-3',
     mediaAlt: 'Open-source bio printer concept prototype',
     highlights: [
       'Used a Voron V0 as the base design for the bio printer.',
@@ -149,7 +153,8 @@ export const PROJECTS: Project[] = [
     name: 'Finger Force and Angle Measurement Device',
     description:
       'At Toronto Metropolitan University, I designed and tested a device to measure finger force and angle for stroke rehabilitation research.',
-    id: 'project-4',
+    slug: 'finger-force-measurement',
+    legacyAnchor: 'project-4',
     highlights: [
       'Built a custom ESP32 board with a TMC6300-LA motor driver, Hall-effect sensing, and reverse-current sensing.',
       'Wrote the field-oriented motor control logic and calibrated the sensors on the bench.',
@@ -161,7 +166,8 @@ export const PROJECTS: Project[] = [
     description:
       'MGM University | Reverse Engineering and Additive Manufacturing Lab + Advanced Autonomous Aerial Vehicles Lab - Led the design of a lightweight quadcopter frame with a robust flight control system, achieving a 25-minute flight time.',
     video: '/p4.webp',
-    id: 'project-5',
+    slug: 'payload-delivery-quadcopter',
+    legacyAnchor: 'project-5',
     mediaAlt: 'Light to medium payload delivery quadcopter',
     highlights: [
       'Led design and fabrication of a quadcopter for light to medium payload delivery.',
@@ -175,7 +181,8 @@ export const PROJECTS: Project[] = [
     description:
       'Mahatma Gandhi Missions Polytechnic, Aurangabad - Converted a 2011 TATA Nano from ICE to EV with a BLDC motor, 5 kWh battery, and custom adapter plates, achieving a 50 km range and 60 km/h top speed.',
     video: '/P5.webp',
-    id: 'project-6',
+    slug: 'electric-powertrain-conversion',
+    legacyAnchor: 'project-6',
     mediaAlt: 'ICE to electric powertrain conversion analysis',
     highlights: [
       'Led the conversion of a 2011 TATA Nano from ICE to an EV powertrain.',
