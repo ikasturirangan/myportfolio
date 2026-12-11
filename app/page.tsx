@@ -89,6 +89,12 @@ export default function Personal() {
           experimental test equipment, and sensor integration.
         </p>
         <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm">
+          <a
+            className="underline underline-offset-4"
+            href="/kasturirangan-iyengar-resume.pdf"
+          >
+            Résumé (PDF)
+          </a>
           <a className="underline underline-offset-4" href={`mailto:${EMAIL}`}>
             Email me
           </a>

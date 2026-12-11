@@ -66,6 +66,8 @@ export const PROJECTS: Project[] = [
     description:
       'At NYU, I modeled a swellable hyaluronic acid microneedle patch concept for measuring levodopa in interstitial fluid. The model tracked fluid uptake, drug transport through the hydrogel, and the response at the sensing electrode.',
     id: 'biomems',
+    video: '/biomems-mold.webp',
+    mediaAlt: 'CAD rendering of the mold master for the 37-needle BioMEMS array',
     highlights: [
       'Ran 74 Python finite-volume transport simulations and separately screened the needles for elastic buckling.',
       'The reference pulse simulation predicted a 5.8-minute lag to peak current and a 1.8-minute recovery.',

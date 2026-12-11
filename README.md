@@ -1,6 +1,6 @@
 # Kasturirangan Iyengar
 
-This is the source for my [mechanical engineering portfolio](https://ikasturirangan.vercel.app). The site includes my hardware projects, work experience, and writing.
+This is the source for my [mechanical engineering portfolio](https://ikasturirangan.vercel.app). The site includes my hardware projects, work experience, résumé, and writing.
 
 ## Local development
 
