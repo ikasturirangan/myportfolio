@@ -1,6 +1,5 @@
 import Link from 'next/link'
-import { ArrowLeftIcon } from '@radix-ui/react-icons'
-import { ProjectMedia } from '@/components/project-media'
+import { ArrowLeftIcon, ArrowRightIcon } from '@radix-ui/react-icons'
 import { PROJECTS } from '../data'
 
 export const metadata = {
@@ -32,44 +31,37 @@ export default function ProjectsPage() {
         </p>
       </section>
 
-      <section className="grid grid-cols-1 gap-10">
+      <ul className="space-y-3">
         {PROJECTS.map((project) => (
-          <article key={project.id} id={project.id} className="scroll-mt-6 space-y-3">
-            {project.video ? (
-              <div className="relative rounded-2xl bg-zinc-50/40 p-1 ring-1 ring-zinc-200/50 ring-inset dark:bg-zinc-950/40 dark:ring-zinc-800/50">
-                <ProjectMedia
-                  src={project.video}
-                  alt={project.mediaAlt ?? project.name}
+          <li
+            key={project.slug}
+            id={project.legacyAnchor ?? project.slug}
+            className="scroll-mt-6"
+          >
+            <Link
+              href={`/projects/${project.slug}`}
+              className="group block rounded-xl border border-zinc-200 p-4 transition-colors hover:bg-zinc-50 focus-visible:outline-2 dark:border-zinc-800 dark:hover:bg-zinc-900"
+              aria-labelledby={`${project.slug}-title`}
+            >
+              <div className="flex items-start justify-between gap-3">
+                <h2
+                  id={`${project.slug}-title`}
+                  className="text-lg font-medium text-zinc-900 underline-offset-4 group-hover:underline dark:text-zinc-50"
+                >
+                  {project.name}
+                </h2>
+                <ArrowRightIcon
+                  className="mt-1.5 shrink-0 text-zinc-500"
+                  aria-hidden="true"
                 />
               </div>
-            ) : null}
-            <div className="space-y-2.5 px-1">
-              <h2 className="text-lg font-medium text-zinc-900 dark:text-zinc-50">
-                {project.link ? (
-                  <a
-                    className="underline-offset-4 hover:underline"
-                    href={project.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {project.name}
-                  </a>
-                ) : (
-                  project.name
-                )}
-              </h2>
-              <p className="text-base text-zinc-600 dark:text-zinc-400">
+              <p className="mt-1 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
                 {project.description}
               </p>
-              <ul className="list-disc space-y-1 pl-5 text-sm text-zinc-600 dark:text-zinc-400">
-                {project.highlights.map((item) => (
-                  <li key={item}>{item}</li>
-                ))}
-              </ul>
-            </div>
-          </article>
+            </Link>
+          </li>
         ))}
-      </section>
+      </ul>
     </main>
   )
 }
