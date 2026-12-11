@@ -197,8 +197,8 @@ export default function Personal() {
           <div>
             <dt className="font-medium">Mechanical design</dt>
             <dd className="mt-1 text-zinc-600 dark:text-zinc-400">
-              SolidWorks, Fusion 360, Autodesk Inventor, GD&amp;T, tolerance
-              stack-up, DFM/DFA
+              SolidWorks, Siemens NX, Fusion 360, Autodesk Inventor, GD&amp;T,
+              tolerance stack-up, DFM/DFA
             </dd>
           </div>
           <div>
